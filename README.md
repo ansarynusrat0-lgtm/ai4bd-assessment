@@ -77,7 +77,7 @@ Invalid input (wrong shape, NaN/inf, values outside [0, 1], non-numeric, None) r
 - **Not tested:** other noise types or levels (training and test noise had the same type and std, which is the easiest case; Hendrycks & Dietterich warn that directly fitting the test corruption makes robustness look better than it is, Appendix B), other seeds, other models, real scanned documents, or calibration. This 8x8 benchmark does not show real-world OCR performance.
 
 ## AI-use disclosure
-I used an AI assistant (Claude, by Anthropic) to help plan the experiment, write the code and draft this README. The numbers in this README come from running the code in this repository (`results/results.json` is the raw output), not from the assistant's estimates.
+I used an AI assistant (Claude, by Anthropic) to plan the experiment, write the code and draft this README. I ran the code myself in Google Colab; the accuracy values, threshold and review counts matched the results reported here. The latency figures in the table come from the assistant's run; my Colab latency was different because timing depends on the machine.
 
 ## Reproduce
 ```bash
