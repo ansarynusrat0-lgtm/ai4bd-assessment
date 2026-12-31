@@ -1,0 +1,111 @@
+{
+  "setup": {
+    "n_train": 1077,
+    "n_val": 360,
+    "n_test": 360,
+    "noise_sigma": 0.2,
+    "seed": 42,
+    "aug_seed": 7,
+    "train_size_proposed": 2154
+  },
+  "baseline": {
+    "val_clean": 0.9722222222222222,
+    "val_noisy": 0.9138888888888889,
+    "test_clean": 0.9555555555555556,
+    "test_noisy": 0.9222222222222223,
+    "latency_ms": 0.07244870000135961,
+    "latency_ms_10_pass_avg": 0.07111143499933803
+  },
+  "proposed": {
+    "val_clean": 0.9722222222222222,
+    "val_noisy": 0.9222222222222223,
+    "test_clean": 0.9527777777777777,
+    "test_noisy": 0.9194444444444444,
+    "threshold": 0.64,
+    "val_noisy_review_count": 59,
+    "val_noisy_accepted_count": 301,
+    "val_noisy_incorrect_among_accepted": 6,
+    "test_noisy_review_count": 42,
+    "test_noisy_incorrect_among_accepted": 11,
+    "test_noisy_accepted_accuracy": 0.9654088050314465,
+    "latency_ms": 0.0737764999968249,
+    "latency_ms_10_pass_avg": 0.07286922000048435
+  },
+  "paired_val_noisy": {
+    "both_correct": 326,
+    "only_baseline_correct": 3,
+    "only_proposed_correct": 6,
+    "both_wrong": 25
+  },
+  "paired_test_noisy": {
+    "both_correct": 329,
+    "only_baseline_correct": 3,
+    "only_proposed_correct": 2,
+    "both_wrong": 26
+  },
+  "validation_cases": [
+    {
+      "why": "baseline ERROR on clean image",
+      "case_id": 77,
+      "true_label": 2,
+      "baseline_clean": {
+        "pred": 1,
+        "confidence": 0.7814
+      },
+      "proposed_clean": {
+        "pred": 1,
+        "confidence": 0.9049
+      },
+      "baseline_noisy": {
+        "pred": 7,
+        "confidence": 0.45
+      },
+      "proposed_noisy": {
+        "pred": 1,
+        "confidence": 0.4181
+      }
+    },
+    {
+      "why": "baseline ERROR on noisy image",
+      "case_id": 17,
+      "true_label": 7,
+      "baseline_clean": {
+        "pred": 7,
+        "confidence": 0.8288
+      },
+      "proposed_clean": {
+        "pred": 7,
+        "confidence": 0.8781
+      },
+      "baseline_noisy": {
+        "pred": 4,
+        "confidence": 0.4209
+      },
+      "proposed_noisy": {
+        "pred": 7,
+        "confidence": 0.4414
+      }
+    },
+    {
+      "why": "correct on both clean and noisy",
+      "case_id": 1,
+      "true_label": 1,
+      "baseline_clean": {
+        "pred": 1,
+        "confidence": 0.992
+      },
+      "proposed_clean": {
+        "pred": 1,
+        "confidence": 0.9977
+      },
+      "baseline_noisy": {
+        "pred": 1,
+        "confidence": 0.9787
+      },
+      "proposed_noisy": {
+        "pred": 1,
+        "confidence": 0.9928
+      }
+    }
+  ]
+}

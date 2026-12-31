@@ -1,0 +1,17 @@
+loaded models/proposed.joblib, review threshold = 0.64
+
+NORMAL (clean image) | case ID 1, true label 1
+  -> {"digit": 1, "confidence": 0.9977, "decision": "ACCEPT"}
+UNCERTAIN -> REVIEW (noisy image) | case ID 17, true label 7
+  -> {"digit": 7, "confidence": 0.4414, "decision": "REVIEW"}
+
+INVALID (flat vector of 64 numbers) -> ValueError: input must have shape (8, 8), got (64,)
+INVALID (wrong size 7x8) -> ValueError: input must have shape (8, 8), got (7, 8)
+INVALID (contains NaN) -> ValueError: input contains NaN or infinite values
+INVALID (not normalized (raw 0-16 pixels)) -> ValueError: pixel values must be normalized to [0, 1] (got min=0.000, max=16.000)
+INVALID (text instead of numbers) -> ValueError: input must be numeric (an 8x8 array of numbers)
+INVALID (None) -> ValueError: input must have shape (8, 8), got ()
+
+CLI example: python robust_digits.py models/proposed.joblib '<8x8 json>'
+  -> {"digit": 1, "confidence": 0.9977, "decision": "ACCEPT"}
+  (bad input via CLI) -> INVALID INPUT: input must have shape (8, 8), got (1, 1)

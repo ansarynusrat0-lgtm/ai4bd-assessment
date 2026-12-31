@@ -1,0 +1,71 @@
+=== case ID 77 | true label 2 | baseline ERROR on clean image ===
+--- clean image ---
+        **@@::  
+      ..@@@@##  
+      ==%%@@##  
+      --**@@--  
+    ==**@@%%    
+  ++@@@@%%      
+  ..==%%@@++    
+        **@@##  
+baseline  clean: predicts 1 (p=0.781), runner-up 2 (p=0.129)
+proposed  clean: predicts 1 (p=0.905), runner-up 2 (p=0.066)
+--- noisy image ---
+    ..  **@@    
+        %%%%@@--
+      ..%%####  
+      ----@@::..
+    --##@@##--::
+  ##@@@@**  ::  
+    ++%%%%==    
+==  ..  **%%::  
+baseline  noisy: predicts 7 (p=0.450), runner-up 1 (p=0.197)
+proposed  noisy: predicts 1 (p=0.418), runner-up 7 (p=0.240)
+
+=== case ID 17 | true label 7 | baseline ERROR on noisy image ===
+--- clean image ---
+      ==@@**    
+  ..%%@@%%%%    
+  --**  **##    
+    ..--@@**..  
+    @@@@@@@@##  
+    ==##%%==..  
+      **%%      
+      **++      
+baseline  clean: predicts 7 (p=0.829), runner-up 4 (p=0.110)
+proposed  clean: predicts 7 (p=0.878), runner-up 4 (p=0.090)
+--- noisy image ---
+  ::  --@@++    
+  ==%%@@==%%    
+  ::%%  ****  ::
+..::....%%**..  
+    @@@@%%@@==  
+  ----**====    
+      --@@    --
+++    ##@@    ..
+baseline  noisy: predicts 4 (p=0.421), runner-up 7 (p=0.354)
+proposed  noisy: predicts 7 (p=0.441), runner-up 4 (p=0.403)
+
+=== case ID 1 | true label 1 | correct on both clean and noisy ===
+--- clean image ---
+      ##%%--    
+      **@@++    
+    ..@@@@--    
+  ==@@@@@@..    
+      @@@@..    
+      @@@@--    
+      @@@@--    
+      **@@**    
+baseline  clean: predicts 1 (p=0.992), runner-up 4 (p=0.003)
+proposed  clean: predicts 1 (p=0.998), runner-up 8 (p=0.001)
+--- noisy image ---
+    ..@@==      
+    ..%%@@##    
+    --@@@@::::  
+  --@@@@@@::==  
+    ..@@@@    ..
+....  @@@@==..  
+..  ..@@##--    
+  ::  %%**++  ..
+baseline  noisy: predicts 1 (p=0.979), runner-up 4 (p=0.011)
+proposed  noisy: predicts 1 (p=0.993), runner-up 8 (p=0.004)
